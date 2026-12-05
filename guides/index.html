@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="ivory">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F3EFE6" />
+  <title>2026 Field Guides — ÉTOILE Almanach</title>
+  <meta name="description" content="Three dated 2026 independent fine-dining field guides covering methodology, global spatial density across 47 cities, and East Asia vs. Europe operations." />
+  <meta name="author" content="Yunpeng Li" />
+  <meta name="citation_author" content="Yunpeng Li" />
+  <meta name="citation_publication_date" content="2026/12/05" />
+  <link rel="canonical" href="https://me.imuxuan.com/etoile-almanach/guides/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="ÉTOILE Almanach" />
+  <meta property="og:title" content="2026 Field Guides — ÉTOILE Almanach" />
+  <meta property="og:description" content="Three dated 2026 independent fine-dining field guides covering methodology, global spatial density across 47 cities, and East Asia vs. Europe operations." />
+  <meta property="og:url" content="https://me.imuxuan.com/etoile-almanach/guides/" />
+  <meta property="article:published_time" content="2026-12-05T00:00:00+08:00" />
+  <link rel="icon" href="../icon-192.png" sizes="192x192" type="image/png" />
+  <link rel="icon" href="../icon-512.png" sizes="512x512" type="image/png" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" sizes="180x180" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="./guides.css" />
+  <script>
+(function () {
+  var saved = null;
+  try { saved = localStorage.getItem('etoile_theme'); } catch (e) {}
+  if (saved === 'noir' || saved === 'ivory') {
+    document.documentElement.setAttribute('data-theme', saved);
+  }
+  window.toggleGuideTheme = function () {
+    var cur = document.documentElement.getAttribute('data-theme') || 'ivory';
+    var next = cur === 'ivory' ? 'noir' : 'ivory';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem('etoile_theme', next); } catch (e) {}
+    var btn = document.getElementById('theme-toggle-btn');
+    if (btn) btn.textContent = next === 'noir' ? 'IVORY / 象牙白' : 'NOIR / 暗夜版';
+  };
+  document.addEventListener('DOMContentLoaded', function () {
+    var cur = document.documentElement.getAttribute('data-theme') || 'ivory';
+    var btn = document.getElementById('theme-toggle-btn');
+    if (btn) btn.textContent = cur === 'noir' ? 'IVORY / 象牙白' : 'NOIR / 暗夜版';
+  });
+})();
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Étoile Almanach — 2026 Culinary Field Guides",
+  "datePublished": "2026-12-05",
+  "url": "https://me.imuxuan.com/etoile-almanach/guides/",
+  "author": {
+    "@type": "Person",
+    "name": "Yunpeng Li",
+    "sameAs": [
+      "https://orcid.org/0009-0009-4583-7780",
+      "https://www.wikidata.org/wiki/Q142387674"
+    ]
+  },
+  "hasPart": [
+    {
+      "@type": "Article",
+      "headline": "The Étoile Fieldwork Methodology: Auditing 492 Fine-Dining Rooms Without PR or Sponsorship",
+      "datePublished": "2026-12-05",
+      "url": "https://me.imuxuan.com/etoile-almanach/guides/etoile-fieldwork-methodology-492-venues-2026.html"
+    },
+    {
+      "@type": "Article",
+      "headline": "Mapping 47 Cities Across Six Continents: A Spatial Density Guide to Global Fine-Dining Fieldwork",
+      "datePublished": "2026-12-05",
+      "url": "https://me.imuxuan.com/etoile-almanach/guides/global-michelin-spatial-density-guide-2026.html"
+    },
+    {
+      "@type": "Article",
+      "headline": "East Asia vs. Europe Fine-Dining Field Guide: Reservation Mechanics, Service Pacing, and Solo-Diner Parity",
+      "datePublished": "2026-12-05",
+      "url": "https://me.imuxuan.com/etoile-almanach/guides/east-asia-vs-europe-fine-dining-field-guide-2026.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <div class="guide-frame">
+    <div class="top-colophon">
+      <span>ÉTOILE FIELD GUIDES · 2026 EDITION · PUBLISHED 2026-12-05</span>
+      <div class="colophon-actions">
+        <span>47 VILLES · 492 TABLES · 579★</span>
+        <button class="text-action-btn" id="theme-toggle-btn" type="button" onclick="toggleGuideTheme()">NOIR / 暗夜版</button>
+      </div>
+    </div>
+
+    <header class="guide-masthead">
+      <a class="guide-back-link" href="../">&larr; Back to Atlas / 返回图谱</a>
+      <a class="guide-brand" href="./">
+        <div class="guide-brand-title">ÉTOILE</div>
+        <div class="guide-brand-sub">Field Guides &amp; Methodology · 2026</div>
+      </a>
+      <div class="guide-masthead-meta">
+        <div>By Yunpeng Li (李云鹏)</div>
+        <div><a href="https://orcid.org/0009-0009-4583-7780" rel="noopener">ORCID 0009-0009-4583-7780</a></div>
+      </div>
+    </header>
+
+    <nav class="guide-nav-strip" aria-label="Field Guides Navigation"><div class="guide-nav-inner"><a class="guide-nav-item active" href="./"><span>INDEX</span><span class="guide-nav-cn">全部指南</span></a><a class="guide-nav-item" href="./etoile-fieldwork-methodology-492-venues-2026.html"><span>I · Methodology</span><span class="guide-nav-cn">评鉴规范</span></a><a class="guide-nav-item" href="./global-michelin-spatial-density-guide-2026.html"><span>II · Spatial Density</span><span class="guide-nav-cn">空间规划</span></a><a class="guide-nav-item" href="./east-asia-vs-europe-fine-dining-field-guide-2026.html"><span>III · East Asia vs. Europe</span><span class="guide-nav-cn">欧亚对比</span></a></div></nav>
+
+    <main>
+      <section class="index-hero">
+        <div class="editorial-kicker">2026 Curated Guides &middot; Published December 5, 2026</div>
+        <h1 class="index-h1">Independent Fine-Dining Field Guides &amp; Methodology</h1>
+        <p class="index-lead">
+          Three dated English and bilingual operational guides published alongside the open-access
+          <strong>Étoile Almanach</strong>&mdash;documenting 12 years of anonymous, 100% self-funded dining
+          fieldwork across <strong>492 matched fine-dining rooms</strong> in <strong>47 cities on six continents</strong>.
+        </p>
+      </section>
+
+      <div class="kpi-strip" aria-label="Corpus Totals">
+        <div class="kpi-cell"><div class="kpi-val">492</div><div class="kpi-lbl">FINE-DINING VENUES / 典藏席位</div></div>
+        <div class="kpi-cell"><div class="kpi-val">384</div><div class="kpi-lbl">MICHELIN-STARRED / 摘星餐厅</div></div>
+        <div class="kpi-cell"><div class="kpi-val">579★</div><div class="kpi-lbl">CUMULATIVE STARS / 累计星数</div></div>
+        <div class="kpi-cell"><div class="kpi-val">47 / 6</div><div class="kpi-lbl">CITIES &amp; CONTINENTS / 城邦与大洲</div></div>
+      </div>
+
+      <section class="guide-grid" aria-label="Three 2026 Field Guides">
+        <a class="guide-card" href="./etoile-fieldwork-methodology-492-venues-2026.html"><div class="guide-card-num"><strong>GUIDE I</strong><span>2026-12-05 &middot; 7 min read</span></div><h2 class="guide-card-title">The Étoile Fieldwork Methodology: Auditing 492 Fine-Dining Rooms Without PR or Sponsorship</h2><p class="guide-card-desc">The zero-PR, 100% self-funded, geo-verified 100-point rubric behind Étoile Almanach—grounded in 492 matched venues, 384 Michelin-starred rooms, 61 50 Best tables, and 13 Chef Hat rooms across 47 cities on six continents.</p><div class="guide-card-cta"><span>Read Guide / 阅读全文</span><span>&rarr;</span></div></a><a class="guide-card" href="./global-michelin-spatial-density-guide-2026.html"><div class="guide-card-num"><strong>GUIDE II</strong><span>2026-12-05 &middot; 6 min read</span></div><h2 class="guide-card-title">Mapping 47 Cities Across Six Continents: A Spatial Density Guide to Global Fine-Dining Fieldwork</h2><p class="guide-card-desc">How 492 fine-dining venues cluster into 47 metropolitan hubs versus 279 unindexed transit corridors, with regional distributions and three spatial archetypes for multi-continent trip planning.</p><div class="guide-card-cta"><span>Read Guide / 阅读全文</span><span>&rarr;</span></div></a><a class="guide-card" href="./east-asia-vs-europe-fine-dining-field-guide-2026.html"><div class="guide-card-num"><strong>GUIDE III</strong><span>2026-12-05 &middot; 6 min read</span></div><h2 class="guide-card-title">East Asia vs. Europe Fine-Dining Field Guide: Reservation Mechanics, Service Pacing, and Solo-Diner Parity</h2><p class="guide-card-desc">Comparative operational field guide contrasting East Asia &amp; Greater China against Europe across reservation mechanics, thermal precision vs. sauce architecture, and solo-diner parity.</p><div class="guide-card-cta"><span>Read Guide / 阅读全文</span><span>&rarr;</span></div></a>
+      </section>
+
+      <aside class="integrity-band">
+        <div>
+          <strong>Editorial Integrity:</strong> Zero PR invitations, zero sponsorships, zero advertising, and zero generative fabrication.
+          Every statistic, visit date, and award trajectory traces directly to the live
+          <a href="../" style="color:var(--rouge);text-decoration:none;border-bottom:1px solid var(--rouge);">Étoile Almanach</a> dataset
+          (57 three-star, 81 two-star, 246 one-star, 17 Green Star, 61 World&rsquo;s / Asia&rsquo;s 50 Best, and 13 Australian Chef Hat venues).
+        </div>
+      </aside>
+    </main>
+
+    <footer class="guide-footer">
+      <span>100% Self-Funded · Zero PR · Geo-Verified Fieldwork (2014–2026)</span>
+      <span>
+        <a href="../">Live Atlas</a> &middot;
+        <a href="./">All 2026 Guides</a> &middot;
+        <a href="https://me.imuxuan.com/" rel="noopener">Author Homepage</a> &middot;
+        <a href="https://orcid.org/0009-0009-4583-7780" rel="noopener">ORCID</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>

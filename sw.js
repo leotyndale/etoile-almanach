@@ -1,4 +1,4 @@
-const CACHE_NAME = "etoile-almanach-v10";
+const CACHE_NAME = "etoile-almanach-v11";
 const ASSETS = [
   "./",
   "./index.html",
