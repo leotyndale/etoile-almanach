@@ -28,6 +28,14 @@
 
 ---
 
+## 配套出版专著与开源方法论白皮书
+
+- **英文实体 / Kindle 专著（Amazon KDP，作者自主版权）**：*On My Own Tab: 492 Fine-Dining Rooms in 47 Cities*（[Kindle 版](https://www.amazon.com/dp/B0HVBYZ1J5) · [平装版 ISBN `979-8148971009`](https://www.amazon.com/dp/B0HVJ7Q476)）
+- **免费开放获取技术白皮书（Zenodo）**：[DOI `10.5281/zenodo.24867238`](https://doi.org/10.5281/zenodo.24867238)
+- **作者豆瓣主页**：[李良逸 · 豆瓣图书创作者主页](https://www.douban.com/people/tyndale/)（读过本书或参考过年鉴的朋友，欢迎在豆瓣留一句真实反馈）
+
+---
+
 ## 核心特性
 
 - **零后端、零打包构建**：纯原生 HTML + CSS + JavaScript，不需要 Node.js / Webpack，直接托管在 GitHub Pages，成本为 **0**。
